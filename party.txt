@@ -1,0 +1,55 @@
+
+
+
+
+student@42:~$ make party && ./party
+Loading party... [##########] 100%
+===================================================================================
+ _  _    ____       ____  _   _  ____   ___  ____   _____  __  __     _     ____
+| || |  |___ \     / ___|| | | ||  _ \ |_ _|/ ___| |_   _||  \/  |   / \   / ___|
+| || |_   __) |   | |    | |_| || |_) | | | \___ \   | |  | |\/| |  / _ \  \___ \
+|__   _| / __/    | |___ |  _  ||  _ <  | |  ___) |  | |  | |  | | / ___ \  ___) |
+   |_|  |_____|    \____||_| |_||_| \_\|___||____/   |_|  |_|  |_|/_/   \_\|____/
+ _   _   ___   _   _  ____   _____     ____      _     ____   _____ __   __
+| | | | / _ \ | | | |/ ___| | ____|   |  _ \    / \   |  _ \ |_   _|\ \ / /
+| |_| || | | || | | |\___ \ |  _|     | |_) |  / _ \  | |_) |  | |   \ V /
+|  _  || |_| || |_| | ___) || |___    |  __/  / ___ \ |  _ <   | |    | |
+|_| |_| \___/  \___/ |____/ |_____|   |_|    /_/   \_\|_| \_\  |_|    |_|
+
+		Saturday 12.12.26 - @ 18:00 till late - Kabaty
+
+===================================================================================
+
+
+
+
+	Hey 42 friend,
+	You're invited to my place for a Christmas party!! =DD
+
+	I share a big house in Kabaty with lotsa space for guests,
+	so lets have a big ol' get-together! Bring yourself, drinks
+	(BYOB!) and please bring food to share. (we may order pizza)
+
+	Outfit theme: Programmers at Christmas
+	(ugly sweaters, hoodies + Santa hats, rubber ducks... you get it)
+	Optional Secret Santa: bring a random gift (~20 zl) and we'll do a swap
+	NOTE: we have a cat
+
+	RSVP - DM me on Slack - or 532 676 303
+	+1s welcome, pls just check with me first:
+	Address sent on RSVP (10m walk from Natolin station)
+
+	See you Saturday!
+	@pwarda
+
+	P.S. Party logs will not be pushed to GitHub ;P
+
+
+
+
+===================================================================================
+student@42:~$ exit
+
+
+
+
